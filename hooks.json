@@ -1,0 +1,16 @@
+{
+  "1password-secret-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command|read_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node hooks/op-guard.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

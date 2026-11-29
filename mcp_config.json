@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "1password": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs"
+      ]
+    }
+  }
+}

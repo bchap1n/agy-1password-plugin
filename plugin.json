@@ -1,0 +1,24 @@
+{
+  "name": "1password",
+  "version": "1.0.0",
+  "description": "Zero-exposure 1Password CLI plugin for Google Antigravity on Windows: browse vaults and item metadata, inject secrets into commands and files, and save or update secrets out-of-band with Windows Hello and PreToolUse safety enforcement.",
+  "author": {
+    "name": "bchap1n",
+    "url": "https://github.com/bchap1n"
+  },
+  "homepage": "https://github.com/bchap1n/agy-1password-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bchap1n/agy-1password-plugin"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "1password",
+    "secrets",
+    "security",
+    "mcp",
+    "antigravity",
+    "windows-hello"
+  ]
+}
